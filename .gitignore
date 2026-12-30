@@ -10,3 +10,8 @@
 .idea/
 
 .DS_Store
+
+# Build output
+*.bin
+*.save-failed
+cmake-build-debug/
