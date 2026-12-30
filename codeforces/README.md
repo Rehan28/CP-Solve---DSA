@@ -5,11 +5,15 @@
 | Problem | Solution |
 | :-- | :-- |
 | [A. 2023](<https://codeforces.com/contest/1916/problem/A>) | [cpp](A/A_2023.cpp) |
+| [A. 2-3 Moves](<https://codeforces.com/contest/1716/problem/0>) | [cpp](A/A_2_-_3_Moves.cpp) |
 | [A. A+B](<https://codeforces.com/gym/513012/problem/A>) | [cpp](A/A_A_B.cpp) |
+| [A. A+B Again?](<https://codeforces.com/contest/1999/problem/0>) | [cpp](A/A_A_B_Again.cpp) |
+| [A. A Gift From Orangutan](<https://codeforces.com/contest/2030/problem/0>) | [cpp](A/A_A_Gift_From_Orangutan.cpp) |
 | [A. AB Balance](<https://codeforces.com/problemset/problem/1606/A>) | [cpp](A/A_AB_Balance.cpp) |
 | [A. AB Mahin](<https://codeforces.com/gym/535507/problem/A>) | [cpp](A/A_AB_Mahin.cpp) |
 | [A. ABC](<https://codeforces.com/contest/1632/problem/A>) | [cpp](A/A_ABC.cpp) |
 | [A. ABC String](<https://codeforces.com/problemset/problem/1494/A#>) | [cpp](A/A_ABC_String.cpp) |
+| [A. Absolute Maximization](<https://codeforces.com/contest/1763/problem/0>) | [cpp](A/A_Absolute_Maximization.cpp) |
 | [A. Accumulation of Dominoes](<https://codeforces.com/contest/1725/problem/A>) | [cpp](A/A_Accumulation_of_Dominoes.cpp) |
 | [A. ACM ICPC](<https://codeforces.com/contest/890/problem/A>) | [cpp](A/A_ACM_ICPC.cpp) |
 | [A. Add and Divide](<https://codeforces.com/problemset/problem/1485/A>) | [cpp](A/A_Add_and_Divide.cpp) |
@@ -27,6 +31,8 @@
 | [A. Another String Minimization Problem](<https://codeforces.com/problemset/problem/1706/A>) | [cpp](A/A_Another_String_Minimization_Problem.cpp) |
 | [A. Anton and Letters](<https://codeforces.com/contest/443/problem/A>) | [cpp](A/A_Anton_and_Letters.cpp) |
 | [A. Are You a Robot?](<https://codeforces.com/contest/1812/problem/A?csrf_token=d925f4c83d9204d2bc7f6a26a73ae07e>) | [cpp](A/A_Are_You_a_Robot.cpp) |
+| [A. Array Coloring](<https://codeforces.com/contest/1857/problem/0>) | [cpp](A/A_Array_Coloring.cpp) |
+| [A. Array Divisibility](<https://codeforces.com/contest/1983/problem/0>) | [cpp](A/A_Array_Divisibility.cpp) |
 | [A. AvtoBus](<https://codeforces.com/problemset/problem/1679/A>) | [cpp](A/A_AvtoBus.cpp) |
 | [A. Be Positive](<https://codeforces.com/problemset/problem/2149/A>) | [cpp](A/A_Be_Positive.cpp) |
 | [A. Beautiful Average](<https://codeforces.com/contest/2162/problem/A>) | [cpp](A/A_Beautiful_Average.cpp) |
@@ -41,25 +47,39 @@
 | [A. Burenka Plays with Fractions](<https://codeforces.com/contest/1720/problem/A>) | [cpp](A/A_Burenka_Plays_with_Fractions.cpp) |
 | [A. Buy a Shovel](<https://codeforces.com/contest/732/problem/A>) | [cpp](A/A_Buy_a_Shovel.cpp) |
 | [A. Candies for Nephews](<https://codeforces.com/contest/2145/problem/A>) | [cpp](A/A_Candies_for_Nephews.cpp) |
+| [A. Card Exchange](<https://codeforces.com/contest/1966/problem/0>) | [cpp](A/A_Card_Exchange.cpp) |
 | [A. Carrot Cakes](<https://codeforces.com/contest/799/problem/A>) | [cpp](A/A_Carrot_Cakes.cpp) |
+| [A. Catch the Coin](<https://codeforces.com/contest/1989/problem/0>) | [cpp](A/A_Catch_the_Coin.cpp) |
+| [A. Channel](<https://codeforces.com/contest/1863/problem/0>) | [cpp](A/A_Channel.cpp) |
 | [A. Chemistry](<https://codeforces.com/contest/1888/problem/A>) | [cpp](A/A_Chemistry.cpp) |
+| [A. Chess For Three](<https://codeforces.com/contest/1973/problem/0>) | [cpp](A/A_Chess_For_Three.cpp) |
+| [A. Chip Game](<https://codeforces.com/contest/1719/problem/0>) | [cpp](A/A_Chip_Game.cpp) |
+| [A. Cipher Shifer](<https://codeforces.com/contest/1840/problem/0>) | [cpp](A/A_Cipher_Shifer.cpp) |
 | [A. Circle of Students](<https://codeforces.com/problemset/problem/1203/A>) | [cpp](A/A_Circle_of_Students.cpp) |
+| [A. Circuit](<https://codeforces.com/contest/2032/problem/0>) | [cpp](A/A_Circuit.cpp) |
 | [A. Cirno's Perfect Bitmasks Classroom](<https://codeforces.com/contest/1688/problem/A>) | [cpp](A/A_Cirno_s_Perfect_Bitmasks_Classroom.cpp) |
 | [A. City Day](<https://codeforces.com/problemset/problem/1199/A>) | [cpp](A/A_City_Day.cpp) |
+| [A. Closest Point](<https://codeforces.com/contest/2004/problem/0>) | [cpp](A/A_Closest_Point.cpp) |
 | [A. Co-prime Array](<https://codeforces.com/contest/660/problem/A>) | [cpp](A/A_Co_prime_Array.cpp) |
 | [A. Codeforces Checking](<https://codeforces.com/contest/1791/problem/A>) | [cpp](A/A_Codeforces_Checking.cpp) |
 | [A. Coffee Break](<https://codeforces.com/gym/101911/problem/A>) | [cpp](A/A_Coffee_Break.cpp) |
 | [A. Coin Transformation](<https://codeforces.com/contest/2043/problem/A>) | [cpp](A/A_Coin_Transformation.cpp) |
+| [A. Coins](<https://codeforces.com/contest/1814/problem/0>) | [cpp](A/A_Coins.cpp) |
 | [A. Colored Balls: Revisited](<https://codeforces.com/contest/1728/problem/A>) | [cpp](A/A_Colored_Balls_Revisited.cpp) |
 | [A. Colorful Stones (Simplified Edition)](<https://codeforces.com/contest/265/problem/A>) | [cpp](A/A_Colorful_Stones_Simplified_Edition.cpp) |
 | [A. Commentary Boxes](<https://codeforces.com/contest/990/problem/A>) | [cpp](A/A_Commentary_Boxes.cpp) |
+| [A. Compare T-Shirt Sizes](<https://codeforces.com/contest/1741/problem/0>) | [cpp](A/A_Compare_T-Shirt_Sizes.cpp) |
+| [A. Consecutive Sum](<https://codeforces.com/contest/1733/problem/0>) | [cpp](A/A_Consecutive_Sum.cpp) |
 | [A. Consecutive Sum Riddle](<https://codeforces.com/problemset/problem/1594/A>) | [cpp](A/A_Consecutive_Sum_Riddle.cpp) |
 | [A. Contest Start](<https://codeforces.com/problemset/problem/1539/A>) | [cpp](A/A_Contest_Start.cpp) |
 | [A. Cover in Water](<https://codeforces.com/contest/1900/problem/A>) | [cpp](A/A_Cover_in_Water.cpp) |
 | [A. Cowardly Rooks](<https://codeforces.com/contest/1749/problem/A>) | [cpp](A/A_Cowardly_Rooks.cpp) |
+| [A. Creating Words](<https://codeforces.com/contest/1985/problem/0>) | [cpp](A/A_Creating_Words.cpp) |
 | [A. Crossmarket](<https://codeforces.com/contest/1715/problem/A>) | [cpp](A/A_Crossmarket.cpp) |
 | [A. Cut the Array](<https://codeforces.com/contest/2144/problem/A>) | [cpp](A/A_Cut_the_Array.cpp) |
+| [A. Cut the Triangle](<https://codeforces.com/contest/1767/problem/0>) | [cpp](A/A_Cut_the_Triangle.cpp) |
 | [A. Destroyer](<https://codeforces.com/contest/1836/problem/A>) | [cpp](A/A_Destroyer.cpp) |
+| [A. Destroying Bridges](<https://codeforces.com/contest/1944/problem/0>) | [cpp](A/A_Destroying_Bridges.cpp) |
 | [A. Diagonals](<https://codeforces.com/contest/1995/problem/A>) | [cpp](A/A_Diagonals.cpp) |
 | [A. Difference Operations](<https://codeforces.com/contest/1708/problem/A>) | [cpp](A/A_Difference_Operations.cpp) |
 | [A. Difficult Contest](<https://codeforces.com/contest/2125/problem/A>) | [cpp](A/A_Difficult_Contest.cpp) |
@@ -67,13 +87,21 @@
 | [A. Dima and Friends](<https://codeforces.com/problemset/problem/272/A>) | [cpp](A/A_Dima_and_Friends.cpp) |
 | [A. Diplomas and Certificates](<https://codeforces.com/contest/818/problem/A>) | [cpp](A/A_Diplomas_and_Certificates.cpp) |
 | [A. Disjoint Sets Union](<https://codeforces.com/edu/course/2/lesson/7/1/practice/contest/289390/problem/A>) | [cpp](A/A_Disjoint_Sets_Union.cpp) |
+| [A. Distanced Coloring](<https://codeforces.com/contest/2002/problem/0>) | [cpp](A/A_Distanced_Coloring.cpp) |
+| [A. Distinct Buttons](<https://codeforces.com/contest/1909/problem/0>) | [cpp](A/A_Distinct_Buttons.cpp) |
 | [A. Distinct Numbers](<https://codeforces.com/gym/102961/problem/A>) | [cpp](A/A_Distinct_Numbers.cpp) |
 | [A. Div. 7](<https://codeforces.com/contest/1633/problem/A>) | [cpp](A/A_Div_7.cpp) |
 | [A. Diverse Team](<https://codeforces.com/contest/988/problem/A>) | [cpp](A/A_Diverse_Team.cpp) |
+| [A. Divide and Conquer](<https://codeforces.com/contest/1762/problem/0>) | [cpp](A/A_Divide_and_Conquer.cpp) |
 | [A. Divide and Multiply](<https://codeforces.com/problemset/problem/1609/A>) | [cpp](A/A_Divide_and_Multiply.cpp) |
+| [A. Don't Try to Count](<https://codeforces.com/contest/1881/problem/0>) | [cpp](A/A_Don_t_Try_to_Count.cpp) |
 | [A. Doors and Keys](<https://codeforces.com/contest/1644/problem/A>) | [cpp](A/A_Doors_and_Keys.cpp) |
+| [A. Dora's Set](<https://codeforces.com/contest/2007/problem/0>) | [cpp](A/A_Dora_s_Set.cpp) |
+| [A. Doremy's Paint](<https://codeforces.com/contest/1764/problem/0>) | [cpp](A/A_Doremy_s_Paint.cpp) |
 | [A. Doremy's Paint 3](<https://codeforces.com/contest/1890/problem/A>) | [cpp](A/A_Doremy_s_Paint_3.cpp) |
 | [A. Download More RAM](<https://codeforces.com/contest/1629/problem/A>) | [cpp](A/A_Download_More_RAM.cpp) |
+| [A. Dr. TC](<https://codeforces.com/contest/2106/problem/0>) | [cpp](A/A_Dr_TC.cpp) |
+| [A. Draw a Square](<https://codeforces.com/contest/2074/problem/0>) | [cpp](A/A_Draw_a_Square.cpp) |
 | [A. Dual Trigger](<https://codeforces.com/contest/1951/problem/A>) | [cpp](A/A_Dual_Trigger.cpp) |
 | [A. DZY Loves Chessboard](<https://codeforces.com/problemset/problem/445/A>) | [cpp](A/A_DZY_Loves_Chessboard.cpp) |
 | [A. Easy Problem](<https://codeforces.com/contest/2044/problem/A>) | [cpp](A/A_Easy_Problem.cpp) |
@@ -81,32 +109,56 @@
 | [A. Ehab Fails to Be Thanos](<https://codeforces.com/problemset/problem/1174/A>) | [cpp](A/A_Ehab_Fails_to_Be_Thanos.cpp) |
 | [A. El fucho](<https://codeforces.com/contest/2155/problem/A>) | [cpp](A/A_El_fucho.cpp) |
 | [A. Elections](<https://codeforces.com/contest/1593/problem/A>) | [cpp](A/A_Elections.cpp) |
+| [A. Entertainment in MAC](<https://codeforces.com/contest/1935/problem/0>) | [cpp](A/A_Entertainment_in_MAC.cpp) |
 | [A. Equal Occurrences](<https://codeforces.com/contest/2146/problem/A>) | [cpp](A/A_Equal_Occurrences.cpp) |
 | [A. Equation](<https://codeforces.com/contest/1269/problem/A>) | [cpp](A/A_Equation.cpp) |
 | [A. Equidistant Letters](<https://codeforces.com/contest/1626/problem/A>) | [cpp](A/A_Equidistant_Letters.cpp) |
+| [A. Escalator Conversations](<https://codeforces.com/contest/1851/problem/0>) | [cpp](A/A_Escalator_Conversations.cpp) |
 | [A. Even Odds](<https://codeforces.com/contest/318/problem/A>) | [cpp](A/A_Even_Odds.cpp) |
 | [A. Everyone Loves to Sleep](<https://codeforces.com/contest/1714/problem/A>) | [cpp](A/A_Everyone_Loves_to_Sleep.cpp) |
 | [A. Exciting Bets](<https://codeforces.com/problemset/problem/1543/A>) | [cpp](A/A_Exciting_Bets.cpp) |
+| [A. Extremely Round](<https://codeforces.com/contest/1766/problem/0>) | [cpp](A/A_Extremely_Round.cpp) |
 | [A. Factorise N+M](<https://codeforces.com/problemset/problem/1740/A>) | [cpp](A/A_Factorise_N_M.cpp) |
+| [A. Farmer John's Challenge](<https://codeforces.com/contest/1942/problem/0>) | [cpp](A/A_Farmer_John_s_Challenge.cpp) |
 | [A. Fashionable Array](<https://codeforces.com/contest/2110/problem/A>) | [cpp](A/A_Fashionable_Array.cpp) |
+| [A. Fibonacciness](<https://codeforces.com/contest/2060/problem/0>) | [cpp](A/A_Fibonacciness.cpp) |
+| [A. Final Verdict](<https://codeforces.com/contest/2078/problem/0>) | [cpp](A/A_Final_Verdict.cpp) |
 | [A. Find K Distinct Points with Fixed Center](<https://codeforces.com/contest/1998/problem/A>) | [cpp](A/A_Find_K_Distinct_Points_with_Fixed_Center.cpp) |
+| [A. FizzBuzz Remixed](<https://codeforces.com/contest/2070/problem/0>) | [cpp](A/A_FizzBuzz_Remixed.cpp) |
+| [A. Flip Flop Sum](<https://codeforces.com/contest/1778/problem/0>) | [cpp](A/A_Flip_Flop_Sum.cpp) |
 | [A. Forbidden Integer](<https://codeforces.com/contest/1845/problem/A>) | [cpp](A/A_Forbidden_Integer.cpp) |
+| [A. Forked!](<https://codeforces.com/contest/1904/problem/0>) | [cpp](A/A_Forked.cpp) |
 | [A. Free Ice Cream](<https://codeforces.com/contest/686/problem/A>) | [cpp](A/A_Free_Ice_Cream.cpp) |
 | [A. Game 23](<https://codeforces.com/contest/1141/problem/A>) | [cpp](A/A_Game_23.cpp) |
+| [A. Game with Board](<https://codeforces.com/contest/1841/problem/0?84b3222409dabfc3dac26409ced8116478d34fd476ad8a79d0157f6027e6b52c=1>) | [cpp](A/A_Game_with_Board.cpp) |
 | [A. Game with Integers](<https://codeforces.com/contest/1899/problem/A>) | [cpp](A/A_Game_with_Integers.cpp) |
+| [A. Garland](<https://codeforces.com/contest/1809/problem/0>) | [cpp](A/A_Garland.cpp) |
 | [A. Gellyfish and Tricolor Pansy](<https://codeforces.com/contest/2116/problem/A>) | [cpp](A/A_Gellyfish_and_Tricolor_Pansy.cpp) |
 | [A. Gift Carpet](<https://codeforces.com/contest/1862/problem/A>) | [cpp](A/A_Gift_Carpet.cpp) |
+| [A. Glory Addicts](<https://codeforces.com/contest/1738/problem/0>) | [cpp](A/A_Glory_Addicts.cpp) |
+| [A. Grasshopper on a Line](<https://codeforces.com/contest/1837/problem/0>) | [cpp](A/A_Grasshopper_on_a_Line.cpp) |
 | [A. Gravity Flip](<https://codeforces.com/contest/405/problem/A>) | [cpp](A/A_Gravity_Flip.cpp) |
+| [A. Greatest Convex](<https://codeforces.com/contest/1768/problem/0>) | [cpp](A/A_Greatest_Convex.cpp) |
+| [A. green_gold_dog, array and permutation](<https://codeforces.com/contest/1867/problem/0>) | [cpp](A/A_green_gold_dog_array_and_permutation.cpp) |
 | [A. Greg and Array](<https://codeforces.com/contest/295/problem/A>) | [cpp](A/A_Greg_and_Array.cpp) |
+| [A. Guess the Maximum](<https://codeforces.com/contest/1979/problem/0>) | [cpp](A/A_Guess_the_Maximum.cpp) |
 | [A. Hall of Fame](<https://codeforces.com/contest/1779/problem/A>) | [cpp](A/A_Hall_of_Fame.cpp) |
 | [A. Hard Way](<https://codeforces.com/contest/1642/problem/A>) | [cpp](A/A_Hard_Way.cpp) |
 | [A. Helmets in Night Light](<https://codeforces.com/problemset/problem/1876/A>) | [cpp](A/A_Helmets_in_Night_Light.cpp) |
 | [A. Hexadecimal's theorem](<https://codeforces.com/problemset/problem/199/A>) | [cpp](A/A_Hexadecimal_s_theorem.cpp) |
+| [A. Hossam and Combinatorics](<https://codeforces.com/contest/1771/problem/0>) | [cpp](A/A_Hossam_and_Combinatorics.cpp) |
+| [A. How Much Does Daytona Cost?](<https://codeforces.com/contest/1878/problem/0>) | [cpp](A/A_How_Much_Does_Daytona_Cost.cpp) |
 | [A. HQ9+](<https://codeforces.com/problemset/problem/133/A>) | [cpp](A/A_HQ_9.cpp) |
 | [A. Ian Visits Mary](<https://codeforces.com/contest/1816/problem/A>) | [cpp](A/A_Ian_Visits_Mary.cpp) |
+| [A. Image](<https://codeforces.com/contest/1721/problem/0>) | [cpp](A/A_Image.cpp) |
+| [A. Immobile Knight](<https://codeforces.com/contest/1739/problem/0>) | [cpp](A/A_Immobile_Knight.cpp) |
 | [A. Increasing Sequence](<https://codeforces.com/problemset/problem/11/A>) | [cpp](A/A_Increasing_Sequence.cpp) |
+| [A. Indirect Sort](<https://codeforces.com/contest/1750/problem/0>) | [cpp](A/A_Indirect_Sort.cpp) |
 | [A. Insert Digit](<https://codeforces.com/contest/1811/problem/A>) | [cpp](A/A_Insert_Digit.cpp) |
+| [A. Intra PSTU Independence Day Programming Contest 2024](<https://codeforces.com/gym/515670/problem/0>) | [cpp](A/A_Intra_PSTU_Independence_Day_Programming_Contest_2024.cpp) |
 | [A. Jagged Swaps](<https://codeforces.com/contest/1896/problem/A>) | [cpp](A/A_Jagged_Swaps.cpp) |
+| [A. Jellyfish and Undertale](<https://codeforces.com/contest/1875/problem/0>) | [cpp](A/A_Jellyfish_and_Undertale.cpp) |
+| [A. Joey Takes Money](<https://codeforces.com/contest/1731/problem/0>) | [cpp](A/A_Joey_Takes_Money.cpp) |
 | [A. Juicer](<https://codeforces.com/contest/709/problem/A>) | [cpp](A/A_Juicer.cpp) |
 | [A. Jzzhu and Children](<https://codeforces.com/problemset/problem/450/A>) | [cpp](A/A_Jzzhu_and_Children.cpp) |
 | [A. K-divisible Sum](<https://codeforces.com/problemset/problem/1476/A>) | [cpp](A/A_K_divisible_Sum.cpp) |
@@ -114,6 +166,7 @@
 | [A. Kevin and Arithmetic](<https://codeforces.com/contest/2061/problem/A>) | [cpp](A/A_Kevin_and_Arithmetic.cpp) |
 | [A. Keyboard](<https://codeforces.com/contest/474/problem/A>) | [cpp](A/A_Keyboard.cpp) |
 | [A. Kitahara Haruki's Gift](<https://codeforces.com/problemset/problem/433/A>) | [cpp](A/A_Kitahara_Haruki_s_Gift.cpp) |
+| [A. Koxia and Whiteboards](<https://codeforces.com/contest/1770/problem/0>) | [cpp](A/A_Koxia_and_Whiteboards.cpp) |
 | [A. Krosh and new sum](<https://codeforces.com/gym/102964/problem/A>) | [cpp](A/A_Krosh_and_new_sum.cpp) |
 | [A. Kuroni and the Gifts](<https://codeforces.com/problemset/problem/1305/A>) | [cpp](A/A_Kuroni_and_the_Gifts.cpp) |
 | [A. LCM Problem](<https://codeforces.com/problemset/problem/1389/A>) | [cpp](A/A_LCM_Problem.cpp) |
@@ -122,18 +175,29 @@
 | [A. Lever](<https://codeforces.com/contest/2131/problem/A>) | [cpp](A/A_Lever.cpp) |
 | [A. Lights Out](<https://codeforces.com/problemset/problem/275/A>) | [cpp](A/A_Lights_Out.cpp) |
 | [A. Line Breaks](<https://codeforces.com/contest/2050/problem/A>) | [cpp](A/A_Line_Breaks.cpp) |
+| [A. Line Trip](<https://codeforces.com/contest/1901/problem/0>) | [cpp](A/A_Line_Trip.cpp) |
 | [A. Lineland Mail](<https://codeforces.com/contest/567/problem/A>) | [cpp](A/A_Lineland_Mail.cpp) |
 | [A. Little Elephant and Rozdil](<https://codeforces.com/problemset/problem/205/A>) | [cpp](A/A_Little_Elephant_and_Rozdil.cpp) |
+| [A. Little Nikita](<https://codeforces.com/contest/1977/problem/0>) | [cpp](A/A_Little_Nikita.cpp) |
 | [A. Long Comparison](<https://codeforces.com/problemset/problem/1613/A>) | [cpp](A/A_Long_Comparison.cpp) |
+| [A. Love Story](<https://codeforces.com/contest/1829/problem/0>) | [cpp](A/A_Love_Story.cpp) |
+| [A. Lucky Numbers](<https://codeforces.com/contest/1808/problem/0>) | [cpp](A/A_Lucky_Numbers.cpp) |
 | [A. LuoTianyi and the Palindrome String](<https://codeforces.com/contest/1825/problem/A>) | [cpp](A/A_LuoTianyi_and_the_Palindrome_String.cpp) |
 | [A. Madoka and Strange Thoughts](<https://codeforces.com/contest/1717/problem/A>) | [cpp](A/A_Madoka_and_Strange_Thoughts.cpp) |
 | [A. Mahmoud and Longest Uncommon Subsequence](<https://codeforces.com/contest/766/problem/A>) | [cpp](A/A_Mahmoud_and_Longest_Uncommon_Subsequence.cpp) |
+| [A. Mainak and Array](<https://codeforces.com/contest/1726/problem/0>) | [cpp](A/A_Mainak_and_Array.cpp) |
+| [A. Make A Equal to B](<https://codeforces.com/contest/1736/problem/0>) | [cpp](A/A_Make_A_Equal_to_B.cpp) |
 | [A. Make All Equal](<https://codeforces.com/contest/2001/problem/A>) | [cpp](A/A_Make_All_Equal.cpp) |
+| [A. Make it Beautiful](<https://codeforces.com/contest/1783/problem/0>) | [cpp](A/A_Make_it_Beautiful.cpp) |
+| [A. Make it White](<https://codeforces.com/contest/1927/problem/0>) | [cpp](A/A_Make_it_White.cpp) |
 | [A. Make It Zero](<https://codeforces.com/problemset/problem/1869/A>) | [cpp](A/A_Make_It_Zero.cpp) |
 | [A. Mark the Photographer](<https://codeforces.com/contest/1705/problem/A>) | [cpp](A/A_Mark_the_Photographer.cpp) |
 | [A. Matching](<https://codeforces.com/contest/1821/problem/A>) | [cpp](A/A_Matching.cpp) |
+| [A. Maximize?](<https://codeforces.com/contest/1968/problem/0>) | [cpp](A/A_Maximize.cpp) |
 | [A. Maximum Distance](<https://codeforces.com/gym/102951/problem/A>) | [cpp](A/A_Maximum_Distance.cpp) |
 | [A. Maximum GCD](<https://codeforces.com/problemset/problem/1370/A>) | [cpp](A/A_Maximum_GCD.cpp) |
+| [A. Maxmina](<https://codeforces.com/contest/1746/problem/0>) | [cpp](A/A_Maxmina.cpp) |
+| [A. Median of an Array](<https://codeforces.com/contest/1946/problem/0>) | [cpp](A/A_Median_of_an_Array.cpp) |
 | [A. Medium Number](<https://codeforces.com/contest/1760/problem/A>) | [cpp](A/A_Medium_Number.cpp) |
 | [A. MEX Destruction](<https://codeforces.com/contest/2049/problem/A>) | [cpp](A/A_MEX_Destruction.cpp) |
 | [A. Meximum Array](<https://codeforces.com/problemset/problem/1628/A>) | [cpp](A/A_Meximum_Array.cpp) |
@@ -145,78 +209,143 @@
 | [A. Minimal Coprime](<https://codeforces.com/contest/2063/problem/A>) | [cpp](A/A_Minimal_Coprime.cpp) |
 | [A. Mocha and Math](<https://codeforces.com/problemset/problem/1559/A>) | [cpp](A/A_Mocha_and_Math.cpp) |
 | [A. Morning Sandwich](<https://codeforces.com/contest/1849/problem/A>) | [cpp](A/A_Morning_Sandwich.cpp) |
+| [A. Moving Chips](<https://codeforces.com/contest/1923/problem/0>) | [cpp](A/A_Moving_Chips.cpp) |
+| [A. Musical Puzzle](<https://codeforces.com/contest/1833/problem/0>) | [cpp](A/A_Musical_Puzzle.cpp) |
+| [A. My First Sorting Problem](<https://codeforces.com/contest/1971/problem/0>) | [cpp](A/A_My_First_Sorting_Problem.cpp) |
 | [A. Nene's Game](<https://codeforces.com/contest/1956/problem/A>) | [cpp](A/A_Nene_s_Game.cpp) |
+| [A. New Palindrome](<https://codeforces.com/contest/1832/problem/0>) | [cpp](A/A_New_Palindrome.cpp) |
 | [A. New Password](<https://codeforces.com/contest/770/problem/A>) | [cpp](A/A_New_Password.cpp) |
 | [A. Next Round](<https://codeforces.com/contest/158/problem/A?fbclid=IwAR3rwq7qnmhtOvnLpvP3ONhlwNTpIrH0YXM3-SCptQBJlDDAMJR0y9zTamY>) | [cpp](A/A_Next_Round.cpp) |
 | [A. Night at the Museum](<https://codeforces.com/contest/731/problem/A>) | [cpp](A/A_Night_at_the_Museum.cpp) |
 | [A. Nilkomol Shetu](<https://codeforces.com/gym/662557/problem/A>) | [cpp](A/A_Nilkomol_Shetu.cpp) |
+| [A. Number Replacement](<https://codeforces.com/contest/1744/problem/0>) | [cpp](A/A_Number_Replacement.cpp) |
 | [A. Oath of the Night's Watch](<https://codeforces.com/contest/768/problem/A>) | [cpp](A/A_Oath_of_the_Night_s_Watch.cpp) |
 | [A. Odd Divisor](<https://codeforces.com/problemset/problem/1475/A>) | [cpp](A/A_Odd_Divisor.cpp) |
+| [A. Odd One Out](<https://codeforces.com/contest/1915/problem/0>) | [cpp](A/A_Odd_One_Out.cpp) |
 | [A. Odd Selection](<https://codeforces.com/problemset/problem/1363/A>) | [cpp](A/A_Odd_Selection.cpp) |
 | [A. Odd Set](<https://codeforces.com/problemset/problem/1542/A>) | [cpp](A/A_Odd_Set.cpp) |
+| [A. Olympiad Date](<https://codeforces.com/contest/2091/problem/0>) | [cpp](A/A_Olympiad_Date.cpp) |
+| [A. One and Two](<https://codeforces.com/contest/1788/problem/0>) | [cpp](A/A_One_and_Two.cpp) |
+| [A. Only Pluses](<https://codeforces.com/contest/1992/problem/0>) | [cpp](A/A_Only_Pluses.cpp) |
 | [A. Painting the Ribbon](<https://codeforces.com/problemset/problem/1954/A>) | [cpp](A/A_Painting_the_Ribbon.cpp) |
 | [A. Panoramix's Prediction](<https://codeforces.com/problemset/problem/80/A>) | [cpp](A/A_Panoramix_s_Prediction.cpp) |
 | [A. Parallelepiped](<https://codeforces.com/problemset/problem/224/A>) | [cpp](A/A_Parallelepiped.cpp) |
+| [A. Password](<https://codeforces.com/contest/1743/problem/0>) | [cpp](A/A_Password.cpp) |
 | [A. Perfect Permutation](<https://codeforces.com/problemset/problem/233/A>) | [cpp](A/A_Perfect_Permutation.cpp) |
 | [A. Perfect Root](<https://codeforces.com/contest/2185/problem/A>) | [cpp](A/A_Perfect_Root.cpp) |
 | [A. Permutation Warm-Up](<https://codeforces.com/contest/2108/problem/A>) | [cpp](A/A_Permutation_Warm_Up.cpp) |
+| [A. Perpendicular Segments](<https://codeforces.com/contest/2026/problem/0>) | [cpp](A/A_Perpendicular_Segments.cpp) |
 | [A. Petr and Book](<https://codeforces.com/problemset/problem/139/A>) | [cpp](A/A_Petr_and_Book.cpp) |
+| [A. Phone Desktop](<https://codeforces.com/contest/1974/problem/0>) | [cpp](A/A_Phone_Desktop.cpp) |
 | [A. Planets](<https://codeforces.com/contest/1730/problem/A>) | [cpp](A/A_Planets.cpp) |
 | [A. Plus or Minus](<https://codeforces.com/contest/1807/problem/A>) | [cpp](A/A_Plus_or_Minus.cpp) |
 | [A. Points in Segments](<https://codeforces.com/contest/1015/problem/A>) | [cpp](A/A_Points_in_Segments.cpp) |
+| [A. Prefix and Suffix Array](<https://codeforces.com/contest/1794/problem/0>) | [cpp](A/A_Prefix_and_Suffix_Array.cpp) |
+| [A. Primary Task](<https://codeforces.com/contest/2000/problem/0>) | [cpp](A/A_Primary_Task.cpp) |
+| [A. Prime Deletion](<https://codeforces.com/contest/1861/problem/0>) | [cpp](A/A_Prime_Deletion.cpp) |
+| [A. Problem Generator](<https://codeforces.com/contest/1980/problem/0>) | [cpp](A/A_Problem_Generator.cpp) |
+| [A. Profitable Interest Rate](<https://codeforces.com/contest/2024/problem/0>) | [cpp](A/A_Profitable_Interest_Rate.cpp) |
 | [A. Question Marks](<https://codeforces.com/contest/1993/problem/A>) | [cpp](A/A_Question_Marks.cpp) |
+| [A. Quintomania](<https://codeforces.com/contest/2036/problem/0>) | [cpp](A/A_Quintomania.cpp) |
 | [A. Race](<https://codeforces.com/contest/2112/problem/A>) | [cpp](A/A_Race.cpp) |
 | [A. Raising Bacteria](<https://codeforces.com/problemset/problem/579/A>) | [cpp](A/A_Raising_Bacteria.cpp) |
 | [A. Rating Increase](<https://codeforces.com/contest/1913/problem/A>) | [cpp](A/A_Rating_Increase.cpp) |
 | [A. Reconnaissance 2](<https://codeforces.com/problemset/problem/34/A>) | [cpp](A/A_Reconnaissance_2.cpp) |
+| [A. Recovering a Small String](<https://codeforces.com/contest/1931/problem/0>) | [cpp](A/A_Recovering_a_Small_String.cpp) |
+| [A. Rectangle Arrangement](<https://codeforces.com/contest/2027/problem/0>) | [cpp](A/A_Rectangle_Arrangement.cpp) |
 | [A. Rectangle Cutting](<https://codeforces.com/contest/1928/problem/A>) | [cpp](A/A_Rectangle_Cutting.cpp) |
 | [A. Recycling Center](<https://codeforces.com/contest/2128/problem/A>) | [cpp](A/A_Recycling_Center.cpp) |
 | [A. Red Versus Blue](<https://codeforces.com/problemset/problem/1659/A>) | [cpp](A/A_Red_Versus_Blue.cpp) |
 | [A. Reverse and Concatenate](<https://codeforces.com/contest/1634/problem/A>) | [cpp](A/A_Reverse_and_Concatenate.cpp) |
 | [A. Rudolf and the Ticket](<https://codeforces.com/contest/1941/problem/A>) | [cpp](A/A_Rudolf_and_the_Ticket.cpp) |
+| [A. Rudolph and Cut the Rope](<https://codeforces.com/contest/1846/problem/0>) | [cpp](A/A_Rudolph_and_Cut_the_Rope.cpp) |
+| [A. Sakurako and Kosuke](<https://codeforces.com/contest/2033/problem/0>) | [cpp](A/A_Sakurako_and_Kosuke.cpp) |
+| [A. Sakurako's Exam](<https://codeforces.com/contest/2008/problem/0>) | [cpp](A/A_Sakurako_s_Exam.cpp) |
 | [A. Sasha and Array Coloring](<https://codeforces.com/contest/1843/problem/A>) | [cpp](A/A_Sasha_and_Array_Coloring.cpp) |
 | [A. Secret Sport](<https://codeforces.com/contest/1894/problem/A>) | [cpp](A/A_Secret_Sport.cpp) |
 | [A. Segment Tree for the Sum](<https://codeforces.com/edu/course/2/lesson/4/1/practice/contest/273169/problem/A>) | [cpp](A/A_Segment_Tree_for_the_Sum.cpp) |
+| [A. Select Three Sticks](<https://codeforces.com/contest/1734/problem/0>) | [cpp](A/A_Select_Three_Sticks.cpp) |
 | [A. Sereja and Bottles](<https://codeforces.com/problemset/problem/315/A>) | [cpp](A/A_Sereja_and_Bottles.cpp) |
+| [A. Serval and Mocha's Array](<https://codeforces.com/contest/1789/problem/0>) | [cpp](A/A_Serval_and_Mocha_s_Array.cpp) |
+| [A. Serval and String Theory](<https://codeforces.com/contest/2085/problem/0>) | [cpp](A/A_Serval_and_String_Theory.cpp) |
 | [A. Setting up Camp](<https://codeforces.com/contest/1945/problem/A>) | [cpp](A/A_Setting_up_Camp.cpp) |
 | [A. Shaass and Oskols](<https://codeforces.com/contest/294/problem/A>) | [cpp](A/A_Shaass_and_Oskols.cpp) |
+| [A. Shape Perimeter](<https://codeforces.com/contest/2056/problem/0>) | [cpp](A/A_Shape_Perimeter.cpp) |
 | [A. Shashliks](<https://codeforces.com/contest/2113/problem/A>) | [cpp](A/A_Shashliks.cpp) |
 | [A. Shizuku Hoshikawa and Farm Legs](<https://codeforces.com/contest/2171/problem/A>) | [cpp](A/A_Shizuku_Hoshikawa_and_Farm_Legs.cpp) |
+| [A. Shohag Loves Mod](<https://codeforces.com/contest/2039/problem/0>) | [cpp](A/A_Shohag_Loves_Mod.cpp) |
 | [A. Shooshuns and Sequence](<https://codeforces.com/problemset/problem/222/A>) | [cpp](A/A_Shooshuns_and_Sequence.cpp) |
+| [A. Short Sort](<https://codeforces.com/contest/1873/problem/0>) | [cpp](A/A_Short_Sort.cpp) |
+| [A. Showstopper](<https://codeforces.com/contest/1798/problem/0>) | [cpp](A/A_Showstopper.cpp) |
+| [A. Shuffle Party](<https://codeforces.com/contest/1937/problem/0>) | [cpp](A/A_Shuffle_Party.cpp) |
 | [A. Simple Design](<https://codeforces.com/contest/1884/problem/A>) | [cpp](A/A_Simple_Design.cpp) |
 | [A. Skibidus and Amog'u](<https://codeforces.com/contest/2065/problem/A>) | [cpp](A/A_Skibidus_and_Amog_u.cpp) |
+| [A. Sliding](<https://codeforces.com/contest/2035/problem/0>) | [cpp](A/A_Sliding.cpp) |
 | [A. Snacktower](<https://codeforces.com/problemset/problem/767/A>) | [cpp](A/A_Snacktower.cpp) |
+| [A. Soccer](<https://codeforces.com/contest/1982/problem/0>) | [cpp](A/A_Soccer.cpp) |
 | [A. Social Experiment](<https://codeforces.com/contest/2184/problem/A>) | [cpp](A/A_Social_Experiment.cpp) |
 | [A. Sorting with Twos](<https://codeforces.com/contest/1891/problem/A>) | [cpp](A/A_Sorting_with_Twos.cpp) |
+| [A. Special Characters](<https://codeforces.com/contest/1948/problem/0>) | [cpp](A/A_Special_Characters.cpp) |
+| [A. Spell Check](<https://codeforces.com/contest/1722/problem/0>) | [cpp](A/A_Spell_Check.cpp) |
+| [A. Split the Multiset](<https://codeforces.com/contest/1988/problem/0>) | [cpp](A/A_Split_the_Multiset.cpp) |
 | [A. Square?](<https://codeforces.com/contest/2167/problem/A>) | [cpp](A/A_Square.cpp) |
 | [A. Square String?](<https://codeforces.com/problemset/problem/1619/A>) | [cpp](A/A_Square_String.cpp) |
+| [A. Square Year](<https://codeforces.com/contest/2114/problem/0>) | [cpp](A/A_Square_Year.cpp) |
+| [A. SSeeeeiinngg DDoouubbllee](<https://codeforces.com/contest/1758/problem/0>) | [cpp](A/A_SSeeeeiinngg_DDoouubbllee.cpp) |
+| [A. Stair, Peak, or Neither?](<https://codeforces.com/contest/1950/problem/0>) | [cpp](A/A_Stair_Peak_or_Neither.cpp) |
+| [A. Strange Splitting](<https://codeforces.com/contest/1984/problem/0>) | [cpp](A/A_Strange_Splitting.cpp) |
 | [A. Strong Password](<https://codeforces.com/contest/1997/problem/A>) | [cpp](A/A_Strong_Password.cpp) |
+| [A. Subarrays Beauty](<https://codeforces.com/gym/534044/problem/0>) | [cpp](A/A_Subarrays_Beauty.cpp) |
 | [A. Sublime Sequence](<https://codeforces.com/contest/2148/problem/A>) | [cpp](A/A_Sublime_Sequence.cpp) |
 | [A. Subtract or Divide](<https://codeforces.com/problemset/problem/1451/A>) | [cpp](A/A_Subtract_or_Divide.cpp) |
 | [A. Sum](<https://codeforces.com/contest/1742/problem/A>) | [cpp](A/A_Sum.cpp) |
 | [A. Sum of Round Numbers](<https://codeforces.com/contest/1352/problem/A>) | [cpp](A/A_Sum_of_Round_Numbers.cpp) |
+| [A. Sum of Three](<https://codeforces.com/contest/1886/problem/0>) | [cpp](A/A_Sum_of_Three.cpp) |
 | [A. Supercentral Point](<https://codeforces.com/problemset/problem/165/A>) | [cpp](A/A_Supercentral_Point.cpp) |
 | [A. Tanya and Stairways](<https://codeforces.com/contest/1005/problem/A>) | [cpp](A/A_Tanya_and_Stairways.cpp) |
 | [A. Technical Support](<https://codeforces.com/problemset/problem/1754/A>) | [cpp](A/A_Technical_Support.cpp) |
+| [A. The Man who became a God](<https://codeforces.com/contest/1847/problem/0>) | [cpp](A/A_The_Man_who_became_a_God.cpp) |
+| [A. The Play Never Ends](<https://codeforces.com/contest/2071/problem/0>) | [cpp](A/A_The_Play_Never_Ends.cpp) |
 | [A. The Ultimate Square](<https://codeforces.com/contest/1748/problem/A>) | [cpp](A/A_The_Ultimate_Square.cpp) |
 | [A. Thorns and Coins](<https://codeforces.com/contest/1932/problem/A>) | [cpp](A/A_Thorns_and_Coins.cpp) |
+| [A. To My Critics](<https://codeforces.com/contest/1850/problem/0>) | [cpp](A/A_To_My_Critics.cpp) |
+| [A. To Zero](<https://codeforces.com/contest/2075/problem/0>) | [cpp](A/A_To_Zero.cpp) |
+| [A. Too Min Too Max](<https://codeforces.com/contest/1934/problem/0>) | [cpp](A/A_Too_Min_Too_Max.cpp) |
 | [A. Traveling Salesman Problem](<https://codeforces.com/contest/1713/problem/A>) | [cpp](A/A_Traveling_Salesman_Problem.cpp) |
 | [A. Treasure Chest](<https://codeforces.com/contest/1895/problem/A>) | [cpp](A/A_Treasure_Chest.cpp) |
 | [A. Treasure Hunt](<https://codeforces.com/contest/2090/problem/A>) | [cpp](A/A_Treasure_Hunt.cpp) |
 | [A. Tricky Template](<https://codeforces.com/contest/1922/problem/A>) | [cpp](A/A_Tricky_Template.cpp) |
+| [A. Trust Nobody](<https://codeforces.com/contest/1826/problem/0>) | [cpp](A/A_Trust_Nobody.cpp) |
 | [A. TubeTube Feed](<https://codeforces.com/contest/1822/problem/A>) | [cpp](A/A_TubeTube_Feed.cpp) |
+| [A. Turtle and Good Strings](<https://codeforces.com/contest/2003/problem/0>) | [cpp](A/A_Turtle_and_Good_Strings.cpp) |
+| [A. Turtle and Piggy Are Playing a Game](<https://codeforces.com/contest/1981/problem/0>) | [cpp](A/A_Turtle_and_Piggy_Are_Playing_a_Game.cpp) |
+| [A. Turtle Puzzle: Rearrange and Negate](<https://codeforces.com/contest/1933/problem/0>) | [cpp](A/A_Turtle_Puzzle_Rearrange_and_Negate.cpp) |
 | [A. Twice](<https://codeforces.com/contest/2037/problem/A>) | [cpp](A/A_Twice.cpp) |
 | [A. Twins](<https://codeforces.com/contest/160/problem/A>) | [cpp](A/A_Twins.cpp) |
 | [A. Two 0-1 sequences](<https://codeforces.com/contest/1704/problem/A>) | [cpp](A/A_Two_0_-_1_sequences.cpp) |
 | [A. Two Elevators](<https://codeforces.com/contest/1729/problem/A>) | [cpp](A/A_Two_Elevators.cpp) |
+| [A. Two Frogs](<https://codeforces.com/contest/2055/problem/0>) | [cpp](A/A_Two_Frogs.cpp) |
+| [A. Two Groups](<https://codeforces.com/contest/1747/problem/0>) | [cpp](A/A_Two_Groups.cpp) |
+| [A. Two Screens](<https://codeforces.com/contest/2025/problem/0>) | [cpp](A/A_Two_Screens.cpp) |
 | [A. Two Vessels](<https://codeforces.com/contest/1872/problem/A>) | [cpp](A/A_Two_Vessels.cpp) |
+| [A. Typical Interview Problem](<https://codeforces.com/contest/1796/problem/0>) | [cpp](A/A_Typical_Interview_Problem.cpp) |
+| [A. Unit Array](<https://codeforces.com/contest/1834/problem/0>) | [cpp](A/A_Unit_Array.cpp) |
+| [A. Upload More RAM](<https://codeforces.com/contest/1987/problem/0>) | [cpp](A/A_Upload_More_RAM.cpp) |
+| [A. Verify Password](<https://codeforces.com/contest/1976/problem/0>) | [cpp](A/A_Verify_Password.cpp) |
 | [A. Vika and Her Friends](<https://codeforces.com/contest/1848/problem/A>) | [cpp](A/A_Vika_and_Her_Friends.cpp) |
+| [A. Vlad and the Best of Five](<https://codeforces.com/contest/1926/problem/0>) | [cpp](A/A_Vlad_and_the_Best_of_Five.cpp) |
 | [A. Vova and Train](<https://codeforces.com/contest/1066/problem/A>) | [cpp](A/A_Vova_and_Train.cpp) |
 | [A. Wael-utiful Array](<https://codeforces.com/gym/564323/problem/A>) | [cpp](A/A_Wael_utiful_Array.cpp) |
+| [A. Wallet Exchange](<https://codeforces.com/contest/1919/problem/0>) | [cpp](A/A_Wallet_Exchange.cpp) |
 | [A. Way Too Long Words](<https://codeforces.com/problemset/problem/71/A>) | [cpp](A/A_Way_Too_Long_Words.cpp) |
 | [A. We Got Everything Covered!](<https://codeforces.com/contest/1925/problem/A>) | [cpp](A/A_We_Got_Everything_Covered.cpp) |
+| [A. We Need the Zero](<https://codeforces.com/contest/1805/problem/0>) | [cpp](A/A_We_Need_the_Zero.cpp) |
+| [A. Wonderful Permutation](<https://codeforces.com/contest/1712/problem/0>) | [cpp](A/A_Wonderful_Permutation.cpp) |
+| [A. Working Week](<https://codeforces.com/contest/1735/problem/0>) | [cpp](A/A_Working_Week.cpp) |
+| [A. X Axis](<https://codeforces.com/contest/1986/problem/0>) | [cpp](A/A_X_Axis.cpp) |
 | [A. Xenia and Divisors](<https://codeforces.com/problemset/problem/342/A>) | [cpp](A/A_Xenia_and_Divisors.cpp) |
 | [A. XXXXX](<https://codeforces.com/problemset/problem/1364/A>) | [cpp](A/A_XXXXX.cpp) |
+| [A. Yes-Yes?](<https://codeforces.com/contest/1759/problem/0>) | [cpp](A/A_Yes-Yes.cpp) |
 | [A. Yet Another Promotion](<https://codeforces.com/contest/1793/problem/A>) | [cpp](A/A_Yet_Another_Promotion.cpp) |
 | [A. Yogurt Sale](<https://codeforces.com/contest/1955/problem/A>) | [cpp](A/A_Yogurt_Sale.cpp) |
 | [A. Young Physicist](<https://codeforces.com/problemset/problem/69/A>) | [cpp](A/A_Young_Physicist.cpp) |
@@ -1095,132 +1224,3 @@
 | [M. Minimum LCM](<https://codeforces.com/contest/1765/problem/M>) | [cpp](M/M_Minimum_LCM.cpp) |
 | [M. Two Operations](<https://codeforces.com/gym/102263/problem/M>) | [cpp](M/M_Two_Operations.cpp) |
 | [N. Fixing the Expression](<https://codeforces.com/contest/2038/problem/N>) | [cpp](N/N_Fixing_the_Expression.cpp) |
-| [A. 2-3 Moves](<https://codeforces.com/contest/1716/problem/0>) | [cpp](other/A_2_-_3_Moves.cpp) |
-| [A. A+B Again?](<https://codeforces.com/contest/1999/problem/0>) | [cpp](other/A_A_B_Again.cpp) |
-| [A. A Gift From Orangutan](<https://codeforces.com/contest/2030/problem/0>) | [cpp](other/A_A_Gift_From_Orangutan.cpp) |
-| [A. Absolute Maximization](<https://codeforces.com/contest/1763/problem/0>) | [cpp](other/A_Absolute_Maximization.cpp) |
-| [A. Array Coloring](<https://codeforces.com/contest/1857/problem/0>) | [cpp](other/A_Array_Coloring.cpp) |
-| [A. Array Divisibility](<https://codeforces.com/contest/1983/problem/0>) | [cpp](other/A_Array_Divisibility.cpp) |
-| [A. Card Exchange](<https://codeforces.com/contest/1966/problem/0>) | [cpp](other/A_Card_Exchange.cpp) |
-| [A. Catch the Coin](<https://codeforces.com/contest/1989/problem/0>) | [cpp](other/A_Catch_the_Coin.cpp) |
-| [A. Channel](<https://codeforces.com/contest/1863/problem/0>) | [cpp](other/A_Channel.cpp) |
-| [A. Chess For Three](<https://codeforces.com/contest/1973/problem/0>) | [cpp](other/A_Chess_For_Three.cpp) |
-| [A. Chip Game](<https://codeforces.com/contest/1719/problem/0>) | [cpp](other/A_Chip_Game.cpp) |
-| [A. Cipher Shifer](<https://codeforces.com/contest/1840/problem/0>) | [cpp](other/A_Cipher_Shifer.cpp) |
-| [A. Circuit](<https://codeforces.com/contest/2032/problem/0>) | [cpp](other/A_Circuit.cpp) |
-| [A. Closest Point](<https://codeforces.com/contest/2004/problem/0>) | [cpp](other/A_Closest_Point.cpp) |
-| [A. Coins](<https://codeforces.com/contest/1814/problem/0>) | [cpp](other/A_Coins.cpp) |
-| [A. Compare T-Shirt Sizes](<https://codeforces.com/contest/1741/problem/0>) | [cpp](other/A_Compare_T-Shirt_Sizes.cpp) |
-| [A. Consecutive Sum](<https://codeforces.com/contest/1733/problem/0>) | [cpp](other/A_Consecutive_Sum.cpp) |
-| [A. Creating Words](<https://codeforces.com/contest/1985/problem/0>) | [cpp](other/A_Creating_Words.cpp) |
-| [A. Cut the Triangle](<https://codeforces.com/contest/1767/problem/0>) | [cpp](other/A_Cut_the_Triangle.cpp) |
-| [A. Destroying Bridges](<https://codeforces.com/contest/1944/problem/0>) | [cpp](other/A_Destroying_Bridges.cpp) |
-| [A. Distanced Coloring](<https://codeforces.com/contest/2002/problem/0>) | [cpp](other/A_Distanced_Coloring.cpp) |
-| [A. Distinct Buttons](<https://codeforces.com/contest/1909/problem/0>) | [cpp](other/A_Distinct_Buttons.cpp) |
-| [A. Divide and Conquer](<https://codeforces.com/contest/1762/problem/0>) | [cpp](other/A_Divide_and_Conquer.cpp) |
-| [A. Don't Try to Count](<https://codeforces.com/contest/1881/problem/0>) | [cpp](other/A_Don_t_Try_to_Count.cpp) |
-| [A. Dora's Set](<https://codeforces.com/contest/2007/problem/0>) | [cpp](other/A_Dora_s_Set.cpp) |
-| [A. Doremy's Paint](<https://codeforces.com/contest/1764/problem/0>) | [cpp](other/A_Doremy_s_Paint.cpp) |
-| [A. Dr. TC](<https://codeforces.com/contest/2106/problem/0>) | [cpp](other/A_Dr_TC.cpp) |
-| [A. Draw a Square](<https://codeforces.com/contest/2074/problem/0>) | [cpp](other/A_Draw_a_Square.cpp) |
-| [A. Entertainment in MAC](<https://codeforces.com/contest/1935/problem/0>) | [cpp](other/A_Entertainment_in_MAC.cpp) |
-| [A. Escalator Conversations](<https://codeforces.com/contest/1851/problem/0>) | [cpp](other/A_Escalator_Conversations.cpp) |
-| [A. Extremely Round](<https://codeforces.com/contest/1766/problem/0>) | [cpp](other/A_Extremely_Round.cpp) |
-| [A. Farmer John's Challenge](<https://codeforces.com/contest/1942/problem/0>) | [cpp](other/A_Farmer_John_s_Challenge.cpp) |
-| [A. Fibonacciness](<https://codeforces.com/contest/2060/problem/0>) | [cpp](other/A_Fibonacciness.cpp) |
-| [A. Final Verdict](<https://codeforces.com/contest/2078/problem/0>) | [cpp](other/A_Final_Verdict.cpp) |
-| [A. FizzBuzz Remixed](<https://codeforces.com/contest/2070/problem/0>) | [cpp](other/A_FizzBuzz_Remixed.cpp) |
-| [A. Flip Flop Sum](<https://codeforces.com/contest/1778/problem/0>) | [cpp](other/A_Flip_Flop_Sum.cpp) |
-| [A. Forked!](<https://codeforces.com/contest/1904/problem/0>) | [cpp](other/A_Forked.cpp) |
-| [A. Game with Board](<https://codeforces.com/contest/1841/problem/0?84b3222409dabfc3dac26409ced8116478d34fd476ad8a79d0157f6027e6b52c=1>) | [cpp](other/A_Game_with_Board.cpp) |
-| [A. Garland](<https://codeforces.com/contest/1809/problem/0>) | [cpp](other/A_Garland.cpp) |
-| [A. Glory Addicts](<https://codeforces.com/contest/1738/problem/0>) | [cpp](other/A_Glory_Addicts.cpp) |
-| [A. Grasshopper on a Line](<https://codeforces.com/contest/1837/problem/0>) | [cpp](other/A_Grasshopper_on_a_Line.cpp) |
-| [A. Greatest Convex](<https://codeforces.com/contest/1768/problem/0>) | [cpp](other/A_Greatest_Convex.cpp) |
-| [A. green_gold_dog, array and permutation](<https://codeforces.com/contest/1867/problem/0>) | [cpp](other/A_green_gold_dog_array_and_permutation.cpp) |
-| [A. Guess the Maximum](<https://codeforces.com/contest/1979/problem/0>) | [cpp](other/A_Guess_the_Maximum.cpp) |
-| [A. Hossam and Combinatorics](<https://codeforces.com/contest/1771/problem/0>) | [cpp](other/A_Hossam_and_Combinatorics.cpp) |
-| [A. How Much Does Daytona Cost?](<https://codeforces.com/contest/1878/problem/0>) | [cpp](other/A_How_Much_Does_Daytona_Cost.cpp) |
-| [A. Image](<https://codeforces.com/contest/1721/problem/0>) | [cpp](other/A_Image.cpp) |
-| [A. Immobile Knight](<https://codeforces.com/contest/1739/problem/0>) | [cpp](other/A_Immobile_Knight.cpp) |
-| [A. Indirect Sort](<https://codeforces.com/contest/1750/problem/0>) | [cpp](other/A_Indirect_Sort.cpp) |
-| [A. Intra PSTU Independence Day Programming Contest 2024](<https://codeforces.com/gym/515670/problem/0>) | [cpp](other/A_Intra_PSTU_Independence_Day_Programming_Contest_2024.cpp) |
-| [A. Jellyfish and Undertale](<https://codeforces.com/contest/1875/problem/0>) | [cpp](other/A_Jellyfish_and_Undertale.cpp) |
-| [A. Joey Takes Money](<https://codeforces.com/contest/1731/problem/0>) | [cpp](other/A_Joey_Takes_Money.cpp) |
-| [A. Koxia and Whiteboards](<https://codeforces.com/contest/1770/problem/0>) | [cpp](other/A_Koxia_and_Whiteboards.cpp) |
-| [A. Line Trip](<https://codeforces.com/contest/1901/problem/0>) | [cpp](other/A_Line_Trip.cpp) |
-| [A. Little Nikita](<https://codeforces.com/contest/1977/problem/0>) | [cpp](other/A_Little_Nikita.cpp) |
-| [A. Love Story](<https://codeforces.com/contest/1829/problem/0>) | [cpp](other/A_Love_Story.cpp) |
-| [A. Lucky Numbers](<https://codeforces.com/contest/1808/problem/0>) | [cpp](other/A_Lucky_Numbers.cpp) |
-| [A. Mainak and Array](<https://codeforces.com/contest/1726/problem/0>) | [cpp](other/A_Mainak_and_Array.cpp) |
-| [A. Make A Equal to B](<https://codeforces.com/contest/1736/problem/0>) | [cpp](other/A_Make_A_Equal_to_B.cpp) |
-| [A. Make it Beautiful](<https://codeforces.com/contest/1783/problem/0>) | [cpp](other/A_Make_it_Beautiful.cpp) |
-| [A. Make it White](<https://codeforces.com/contest/1927/problem/0>) | [cpp](other/A_Make_it_White.cpp) |
-| [A. Maximize?](<https://codeforces.com/contest/1968/problem/0>) | [cpp](other/A_Maximize.cpp) |
-| [A. Maxmina](<https://codeforces.com/contest/1746/problem/0>) | [cpp](other/A_Maxmina.cpp) |
-| [A. Median of an Array](<https://codeforces.com/contest/1946/problem/0>) | [cpp](other/A_Median_of_an_Array.cpp) |
-| [A. Moving Chips](<https://codeforces.com/contest/1923/problem/0>) | [cpp](other/A_Moving_Chips.cpp) |
-| [A. Musical Puzzle](<https://codeforces.com/contest/1833/problem/0>) | [cpp](other/A_Musical_Puzzle.cpp) |
-| [A. My First Sorting Problem](<https://codeforces.com/contest/1971/problem/0>) | [cpp](other/A_My_First_Sorting_Problem.cpp) |
-| [A. New Palindrome](<https://codeforces.com/contest/1832/problem/0>) | [cpp](other/A_New_Palindrome.cpp) |
-| [A. Number Replacement](<https://codeforces.com/contest/1744/problem/0>) | [cpp](other/A_Number_Replacement.cpp) |
-| [A. Odd One Out](<https://codeforces.com/contest/1915/problem/0>) | [cpp](other/A_Odd_One_Out.cpp) |
-| [A. Olympiad Date](<https://codeforces.com/contest/2091/problem/0>) | [cpp](other/A_Olympiad_Date.cpp) |
-| [A. One and Two](<https://codeforces.com/contest/1788/problem/0>) | [cpp](other/A_One_and_Two.cpp) |
-| [A. Only Pluses](<https://codeforces.com/contest/1992/problem/0>) | [cpp](other/A_Only_Pluses.cpp) |
-| [A. Password](<https://codeforces.com/contest/1743/problem/0>) | [cpp](other/A_Password.cpp) |
-| [A. Perpendicular Segments](<https://codeforces.com/contest/2026/problem/0>) | [cpp](other/A_Perpendicular_Segments.cpp) |
-| [A. Phone Desktop](<https://codeforces.com/contest/1974/problem/0>) | [cpp](other/A_Phone_Desktop.cpp) |
-| [A. Prefix and Suffix Array](<https://codeforces.com/contest/1794/problem/0>) | [cpp](other/A_Prefix_and_Suffix_Array.cpp) |
-| [A. Primary Task](<https://codeforces.com/contest/2000/problem/0>) | [cpp](other/A_Primary_Task.cpp) |
-| [A. Prime Deletion](<https://codeforces.com/contest/1861/problem/0>) | [cpp](other/A_Prime_Deletion.cpp) |
-| [A. Problem Generator](<https://codeforces.com/contest/1980/problem/0>) | [cpp](other/A_Problem_Generator.cpp) |
-| [A. Profitable Interest Rate](<https://codeforces.com/contest/2024/problem/0>) | [cpp](other/A_Profitable_Interest_Rate.cpp) |
-| [A. Quintomania](<https://codeforces.com/contest/2036/problem/0>) | [cpp](other/A_Quintomania.cpp) |
-| [A. Recovering a Small String](<https://codeforces.com/contest/1931/problem/0>) | [cpp](other/A_Recovering_a_Small_String.cpp) |
-| [A. Rectangle Arrangement](<https://codeforces.com/contest/2027/problem/0>) | [cpp](other/A_Rectangle_Arrangement.cpp) |
-| [A. Rudolph and Cut the Rope](<https://codeforces.com/contest/1846/problem/0>) | [cpp](other/A_Rudolph_and_Cut_the_Rope.cpp) |
-| [A. Sakurako and Kosuke](<https://codeforces.com/contest/2033/problem/0>) | [cpp](other/A_Sakurako_and_Kosuke.cpp) |
-| [A. Sakurako's Exam](<https://codeforces.com/contest/2008/problem/0>) | [cpp](other/A_Sakurako_s_Exam.cpp) |
-| [A. Select Three Sticks](<https://codeforces.com/contest/1734/problem/0>) | [cpp](other/A_Select_Three_Sticks.cpp) |
-| [A. Serval and Mocha's Array](<https://codeforces.com/contest/1789/problem/0>) | [cpp](other/A_Serval_and_Mocha_s_Array.cpp) |
-| [A. Serval and String Theory](<https://codeforces.com/contest/2085/problem/0>) | [cpp](other/A_Serval_and_String_Theory.cpp) |
-| [A. Shape Perimeter](<https://codeforces.com/contest/2056/problem/0>) | [cpp](other/A_Shape_Perimeter.cpp) |
-| [A. Shohag Loves Mod](<https://codeforces.com/contest/2039/problem/0>) | [cpp](other/A_Shohag_Loves_Mod.cpp) |
-| [A. Short Sort](<https://codeforces.com/contest/1873/problem/0>) | [cpp](other/A_Short_Sort.cpp) |
-| [A. Showstopper](<https://codeforces.com/contest/1798/problem/0>) | [cpp](other/A_Showstopper.cpp) |
-| [A. Shuffle Party](<https://codeforces.com/contest/1937/problem/0>) | [cpp](other/A_Shuffle_Party.cpp) |
-| [A. Sliding](<https://codeforces.com/contest/2035/problem/0>) | [cpp](other/A_Sliding.cpp) |
-| [A. Soccer](<https://codeforces.com/contest/1982/problem/0>) | [cpp](other/A_Soccer.cpp) |
-| [A. Special Characters](<https://codeforces.com/contest/1948/problem/0>) | [cpp](other/A_Special_Characters.cpp) |
-| [A. Spell Check](<https://codeforces.com/contest/1722/problem/0>) | [cpp](other/A_Spell_Check.cpp) |
-| [A. Split the Multiset](<https://codeforces.com/contest/1988/problem/0>) | [cpp](other/A_Split_the_Multiset.cpp) |
-| [A. Square Year](<https://codeforces.com/contest/2114/problem/0>) | [cpp](other/A_Square_Year.cpp) |
-| [A. SSeeeeiinngg DDoouubbllee](<https://codeforces.com/contest/1758/problem/0>) | [cpp](other/A_SSeeeeiinngg_DDoouubbllee.cpp) |
-| [A. Stair, Peak, or Neither?](<https://codeforces.com/contest/1950/problem/0>) | [cpp](other/A_Stair_Peak_or_Neither.cpp) |
-| [A. Strange Splitting](<https://codeforces.com/contest/1984/problem/0>) | [cpp](other/A_Strange_Splitting.cpp) |
-| [A. Subarrays Beauty](<https://codeforces.com/gym/534044/problem/0>) | [cpp](other/A_Subarrays_Beauty.cpp) |
-| [A. Sum of Three](<https://codeforces.com/contest/1886/problem/0>) | [cpp](other/A_Sum_of_Three.cpp) |
-| [A. The Man who became a God](<https://codeforces.com/contest/1847/problem/0>) | [cpp](other/A_The_Man_who_became_a_God.cpp) |
-| [A. The Play Never Ends](<https://codeforces.com/contest/2071/problem/0>) | [cpp](other/A_The_Play_Never_Ends.cpp) |
-| [A. To My Critics](<https://codeforces.com/contest/1850/problem/0>) | [cpp](other/A_To_My_Critics.cpp) |
-| [A. To Zero](<https://codeforces.com/contest/2075/problem/0>) | [cpp](other/A_To_Zero.cpp) |
-| [A. Too Min Too Max](<https://codeforces.com/contest/1934/problem/0>) | [cpp](other/A_Too_Min_Too_Max.cpp) |
-| [A. Trust Nobody](<https://codeforces.com/contest/1826/problem/0>) | [cpp](other/A_Trust_Nobody.cpp) |
-| [A. Turtle and Good Strings](<https://codeforces.com/contest/2003/problem/0>) | [cpp](other/A_Turtle_and_Good_Strings.cpp) |
-| [A. Turtle and Piggy Are Playing a Game](<https://codeforces.com/contest/1981/problem/0>) | [cpp](other/A_Turtle_and_Piggy_Are_Playing_a_Game.cpp) |
-| [A. Turtle Puzzle: Rearrange and Negate](<https://codeforces.com/contest/1933/problem/0>) | [cpp](other/A_Turtle_Puzzle_Rearrange_and_Negate.cpp) |
-| [A. Two Frogs](<https://codeforces.com/contest/2055/problem/0>) | [cpp](other/A_Two_Frogs.cpp) |
-| [A. Two Groups](<https://codeforces.com/contest/1747/problem/0>) | [cpp](other/A_Two_Groups.cpp) |
-| [A. Two Screens](<https://codeforces.com/contest/2025/problem/0>) | [cpp](other/A_Two_Screens.cpp) |
-| [A. Typical Interview Problem](<https://codeforces.com/contest/1796/problem/0>) | [cpp](other/A_Typical_Interview_Problem.cpp) |
-| [A. Unit Array](<https://codeforces.com/contest/1834/problem/0>) | [cpp](other/A_Unit_Array.cpp) |
-| [A. Upload More RAM](<https://codeforces.com/contest/1987/problem/0>) | [cpp](other/A_Upload_More_RAM.cpp) |
-| [A. Verify Password](<https://codeforces.com/contest/1976/problem/0>) | [cpp](other/A_Verify_Password.cpp) |
-| [A. Vlad and the Best of Five](<https://codeforces.com/contest/1926/problem/0>) | [cpp](other/A_Vlad_and_the_Best_of_Five.cpp) |
-| [A. Wallet Exchange](<https://codeforces.com/contest/1919/problem/0>) | [cpp](other/A_Wallet_Exchange.cpp) |
-| [A. We Need the Zero](<https://codeforces.com/contest/1805/problem/0>) | [cpp](other/A_We_Need_the_Zero.cpp) |
-| [A. Wonderful Permutation](<https://codeforces.com/contest/1712/problem/0>) | [cpp](other/A_Wonderful_Permutation.cpp) |
-| [A. Working Week](<https://codeforces.com/contest/1735/problem/0>) | [cpp](other/A_Working_Week.cpp) |
-| [A. X Axis](<https://codeforces.com/contest/1986/problem/0>) | [cpp](other/A_X_Axis.cpp) |
-| [A. Yes-Yes?](<https://codeforces.com/contest/1759/problem/0>) | [cpp](other/A_Yes-Yes.cpp) |

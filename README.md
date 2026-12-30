@@ -18,8 +18,8 @@ Open a judge to see every problem with a link to the statement and to my code. P
 | [CodeChef](codechef/) | 18 |
 | [HackerRank](hackerrank/) | 15 |
 | [CodeMarshal](codemarshal/) | 14 |
-| [Other judges and practice files](other/) | 296 |
-| **Total** | **2,007** |
+| [Other judges and practice files](other/) | 298 |
+| **Total** | **2,009** |
 <!-- index:end -->
 
 Codeforces solutions are grouped by problem letter, which is a rough guide to difficulty: A is usually the easiest.

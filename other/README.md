@@ -1,6 +1,6 @@
 # Other judges and practice files
 
-296 files. Built by `tools/organize.py`.
+298 files. Built by `tools/organize.py`.
 
 These have no saved problem link, or come from smaller judges.
 
@@ -118,6 +118,7 @@ These have no saved problem link, or come from smaller judges.
 | [B1: Final Product (Chapter 1)](<https://www.facebook.com/codingcompetitions/hacker-cup/2025/round-1/problems/B1?source=facebook>) | [cpp](B_1_Final_Product_Chapter_1.cpp) |
 | B arehan | [cpp](B_arehan.cpp) |
 | b icpc pre | [cpp](b_icpc_pre.cpp) |
+| Bangladesh | [cpp](Bangladesh.cpp) |
 | Baniry | [cpp](Baniry.cpp) |
 | Basic | [cpp](Basic.cpp) |
 | Basic NUmber | [cpp](Basic_NUmber.cpp) |
@@ -136,6 +137,7 @@ These have no saved problem link, or come from smaller judges.
 | C | [cpp](C.cpp) |
 | C 2 Bessie s Birthday Cake Hard Version | [cpp](C_2_Bessie_s_Birthday_Cake_Hard_Version.cpp) |
 | class | [cpp](class.cpp) |
+| cmake remon | [cpp](cmake_remon.cpp) |
 | code | [cpp](code.cpp) |
 | COdechef | [cpp](COdechef.cpp) |
 | Combinatorics | [cpp](Combinatorics.cpp) |

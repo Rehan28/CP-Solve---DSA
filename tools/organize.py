@@ -55,6 +55,7 @@ def folder_of(name, problem):
     if folder == "codeforces":
         # The problem letter is a rough guide to difficulty inside a contest.
         found = re.search(r"/problem/(?:\d+/)?([A-Za-z])", problem["url"])
+        found = found or re.match(r"([A-Za-z])\d*\s*[.\-]", problem["name"])
         folder += "/" + (found.group(1).upper() if found else "other")
     return folder
 
